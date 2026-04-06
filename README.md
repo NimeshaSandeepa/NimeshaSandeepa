@@ -9,7 +9,7 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
 </h1>
 
-<h3 align="center">💻 Full-Stack Developer | 🚀 Passionate Creator</h3>
+<h3 align="center">💻 Full-Stack Developer | 🌱 Learning & Building</h3>
 
 ---
 
@@ -24,13 +24,13 @@
 
 <br>
 
-- 🎓 I'm a Computer Science student at IIT (University of Westminster)  
-- 💻 Full-stack developer with real project experience  
-- 🚀 Currently working on a **Laundry App (Go + Flutter)**  
-- 🌱 Currently learning **Flutter & Advanced Backend Development**  
-- 💬 Ask me about **Java, Node.js, Backend Development**  
-- 🎨 I create simple art & share on TikTok (14K+ followers)  
-- ⚡ Fun fact: I enjoy badminton & creative design  
+- 🎓 Computer Science student at IIT (University of Westminster)  
+- 💻 Passionate about full-stack development  
+- 🚀 Currently working on **Digital Paper Reduction System**  
+- 🌱 Currently learning **Node.js & React**  
+- 💬 Ask me about **Java, Web Development, Backend**  
+- 🎨 I share simple art on TikTok (14K+ followers)  
+- ⚡ Fun fact: I enjoy badminton  
 
 <br><br>
 
@@ -56,23 +56,30 @@
 
 ### 🖥️ Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,go,python,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css" />
 </p>
 
 ### 🏗️ Frameworks & Libraries
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,react,flutter,spring" />
+  <img src="https://skillicons.dev/icons?i=nodejs,react" />
 </p>
 
-### 🛢️ Databases & Cloud
+### 🛢️ Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
 ### 🛠️ Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,postman,figma,vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
 </p>
+
+---
+
+### 🚀 Featured Project
+
+- 📌 **Digital Paper Reduction System**  
+  👉 A web-based system built using **Node.js & React** to reduce paper usage by digitizing document workflows.
 
 ---
 
@@ -81,7 +88,7 @@
 <h3 align="center">📊 My Statistics</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=dark&show_icons=true&count_private=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=dark&show_icons=true" />
 </p>
 
 <p align="center">
