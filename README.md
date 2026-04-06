@@ -30,7 +30,7 @@
 - 🌱 Currently learning **Node.js & React**  
 - 💬 Ask me about **Java, Web Development, Backend**  
 - 🎨 I share simple art on TikTok (14K+ followers)  
-- ⚡ Fun fact: I enjoy badminton  
+- ⚡ Fun fact: I enjoy traveling & drawing arts 🎨✈️  
 
 <br><br>
 
